@@ -4,7 +4,7 @@
 # see /usr/share/doc/bash/examples/startup-files for examples.
 # the files are located in the bash-doc package.
 
-# the default umask is set in /etc/profile; for setting the umask
+# the default umask is set in /etc/profile; for setting  umask
 # for ssh logins, install and configure libpam-umask package.
 #umask 022
 
